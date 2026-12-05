@@ -3,7 +3,7 @@
 ---
 
 # A6.1
-## 1.
+## 1.\left(\right)
 The sequence numbers are (in this order from t=1 to t=5): 72,376,680,984,1288
 ## 2.
 376,680,984,x,984
